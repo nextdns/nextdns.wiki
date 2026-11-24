@@ -1,6 +1,6 @@
 To edit the configuration, use the `nextdns config` sub-command.
 
-For example, `nextdns config set -profile=abc123` to set the profile.
+For example, run `nextdns config set -profile=c2ke6y`, replacing `c2ke6y` with your profile ID.
 
 For more advanced configuration edition, use `nextdns config edit`.
 
@@ -83,12 +83,12 @@ Usage of  nextdns config set:
     	
     	The profile id can be prefixed with a condition that is match for
     	each query:
-    	* 10.0.3.0/24=abcdef: A CIDR can be used to restrict a profile to
+    	* 10.0.3.0/24=c2ke6y: A CIDR can be used to restrict a profile to
     	  a subnet.
-    	* 2001:0DB8::/64=abcdef: An IPv6 CIDR.
-    	* 00:1c:42:2e:60:4a=abcdef: A MAC address can be used to restrict
+    	* 2001:0DB8::/64=c2ke6y: An IPv6 CIDR.
+    	* 00:1c:42:2e:60:4a=c2ke6y: A MAC address can be used to restrict
     	  profile to a specific host on the LAN.
-    	* eth0=abcdef: An interface name can be used to restrict a profile
+    	* eth0=c2ke6y: An interface name can be used to restrict a profile
     	  to all hosts behind this interface.
     	
     	This parameter can be repeated. The first match wins.
