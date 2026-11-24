@@ -5,8 +5,8 @@ When installed on a router, NextDNS can apply different profiles based on the LA
 Replace each example profile ID with your own. Here, `c2ke6y` represents the default profile.
 
 If, for instance, we want:
-* Clients in the `10.0.4.0/24` subnet to have the `SUBNET_PROFILE_ID` profile
-* The host with the `00:1c:42:2e:60:4a` MAC address to have the `DEVICE_PROFILE_ID`
+* Clients in the `10.0.4.0/24` subnet to have the `m7v4qa` profile
+* The host with the `00:1c:42:2e:60:4a` MAC address to have the `t9gh3p`
   profile
 * The rest of the network to have the `c2ke6y` profile
 
@@ -14,8 +14,8 @@ The install command would be as follow:
 
 ```
 sudo nextdns config set \
-    -profile 10.0.4.0/24=SUBNET_PROFILE_ID \
-    -profile 00:1c:42:2e:60:4a=DEVICE_PROFILE_ID \
+    -profile 10.0.4.0/24=m7v4qa \
+    -profile 00:1c:42:2e:60:4a=t9gh3p \
     -profile c2ke6y
 sudo nextdns restart
 ```
@@ -28,15 +28,15 @@ appropriate changes to integrate with it.
 When running on the local machine, a profile can be selected based on the active user. This works on macOS, Windows and Linux (systemd-logind) only.
 
 If for instance, we want:
-* Profile `BOB_PROFILE_ID` when user `bob` is logged and active
-* Profile `ALICE_PROFILE_ID` when user `alice` is logged and active
+* Profile `m7v4qa` when user `bob` is logged and active
+* Profile `t9gh3p` when user `alice` is logged and active
 * Profile `c2ke6y` when no user is logged and active
 
 The install command would be as follow:
 ```
 sudo nextdns config set \
-    -profile @bob=BOB_PROFILE_ID \
-    -profile @alice=ALICE_PROFILE_ID \
+    -profile @bob=m7v4qa \
+    -profile @alice=t9gh3p \
     -profile c2ke6y
 sudo nextdns restart
 ```

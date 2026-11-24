@@ -3,7 +3,7 @@ consists of one option per line, exactly as the options accepted by the run
 sub-command without the leading `-`. Lines starting with # are comments and
 ignored. 
 
-In this example, replace `SUBNET_PROFILE_ID`, `DEVICE_PROFILE_ID`, and the default profile ID `c2ke6y` with your own profile IDs.
+In this example, replace `m7v4qa`, `t9gh3p`, and the default profile ID `c2ke6y` with your own profile IDs.
 
 ```
 # Example configuration for NextDNS.
@@ -12,8 +12,8 @@ listen :5353
 setup-router yes
 report-client-info yes
 
-profile 10.0.4.0/24=SUBNET_PROFILE_ID
-profile 00:1c:42:2e:60:4a=DEVICE_PROFILE_ID
+profile 10.0.4.0/24=m7v4qa
+profile 00:1c:42:2e:60:4a=t9gh3p
 profile c2ke6y
 
 forwarder mycompany.com=1.2.3.4,1.2.3.5
